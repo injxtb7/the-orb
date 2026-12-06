@@ -1,8 +1,8 @@
-# Grok Pod
+# The Orb
 
 A desk-sized body for Grok Bots: a 3D-printed orb with a round face, a microphone, and a Raspberry Pi inside.
 
-The Grok Pod (also called the Desk Orb) is a small physical companion for a team of Grok Bots. It sits on a desk, shows the bot on a round 2.8-inch screen, listens through a USB microphone, and speaks through an existing Bluetooth speaker. The shell is a closed ellipsoid — no ports stick out of the sides — designed in OpenSCAD and printed in black PLA. It is inspired by Nestor Ramos's desk pod for Grok Bot. This is the hardware. It is not the bots themselves.
+The Orb is a small physical companion for a team of Grok Bots. It sits on a desk, shows the bot on a round 2.8-inch screen, listens through a USB microphone, and speaks through an existing Bluetooth speaker. The shell is a closed ellipsoid — no ports stick out of the sides — designed in OpenSCAD and printed in black PLA. It is inspired by Nestor Ramos's desk pod for Grok Bot. This is the hardware. It is not the bots themselves.
 
 ## What it does
 

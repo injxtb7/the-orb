@@ -1,5 +1,5 @@
 // =====================================================================
-// Grok desk ORB  -  2-part PLA shell
+// The Orb  -  2-part PLA shell
 // Raspberry Pi 4B (+ small heatsinks) + Elecrow 2.8" round 480x480
 // HDMI display, model DLH04828B (circular CNC aluminum housing).
 // Dimensions from Elecrow 2.8-Size_DLH04828B.pdf and the user manual.
