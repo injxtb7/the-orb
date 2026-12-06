@@ -51,7 +51,7 @@ As of 5 December 2026:
 
 - Closed-shell design for the Elecrow 2.8-inch round display and a Raspberry Pi 4, with an internal cable well and no holes in the sides
 - OpenSCAD source, STLs, and print files
-- The three-part shell, printed in black PLA at a public library maker space and picked up on 5 December 2026. The print came out clean. There are minor white scuffs on the front rim, likely from support removal. The front and back were assembled for the photos below
+- The three-part shell, printed in black PLA at a public library maker space and picked up on 5 December 2026. The print came out clean. There are minor white scuffs on the front rim, likely from support removal. The front and back assemble
 
 **In progress**
 
